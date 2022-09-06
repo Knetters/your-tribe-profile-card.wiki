@@ -1,4 +1,4 @@
-# ## _CSS BASICS:_
+# _CSS BASICS:_
 
 ----------------
 _CSS Celectors:_
