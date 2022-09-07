@@ -87,4 +87,4 @@ _Definitieve schets:_
 
 Ik wilde voor een minimalistische webpagina maken met mijn naam diagonaal geschreven. Mijn naam is heel groot zodat je het niet kan missen. De kleur van de tekst is wit op zwart zodat het meer naar voren komt. Ik heb een paarse vorm onder een deel van mijn tekst om het wat interessanter te maken.
 
-![IMG_5201](https://user-images.githubusercontent.com/60781257/188860661-e29e9d6b-86f5-4d7b-9a10-cb5b216f8279.jpeg)
+![IMG_5201](https://user-images.githubusercontent.com/60781257/188861676-b67b95ca-150a-4ecc-93e9-edcac3c5384c.jpeg)
