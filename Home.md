@@ -44,9 +44,8 @@ _Bronnen_
 * Uitleg object-fit: https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit?retiredLocale=nl
 * Ontwerp van de visitekaart is van: @lamchang op codepen
 * Ontwerp van de star wars tekst is van: @scottbram op codepen
-***
 
-# _Visual hierarchie:_
+# _Visuele hierarchie:_
 
 _Acht schetsen:_
 ***
