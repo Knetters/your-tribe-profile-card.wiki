@@ -1,4 +1,4 @@
-_# :page_with_curl: CSS BASICS:_
+# _CSS BASICS:_
 
 ----------------
 _CSS Celectors:_
