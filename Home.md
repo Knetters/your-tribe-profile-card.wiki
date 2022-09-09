@@ -46,7 +46,7 @@ _Bronnen_
 * Ontwerp van de star wars tekst is van: @scottbram op codepen
 ***
 
-_# Visual hierarchie:_
+# _Visual hierarchie:_
 
 _Acht schetsen:_
 ***
