@@ -1,7 +1,6 @@
 # _CSS BASICS:_
 
 _CSS Celectors:_
-
 ***
 
 _**.card**_
@@ -11,7 +10,6 @@ _**card__bio**_
 Het element .card:hover .card__bio zorgt er voor dat de opacity van de tekst van 0 naar 1 wordt gezet.
 
 _CSS Properties:_
-
 ***
 
 _**Opacity**_
@@ -48,10 +46,9 @@ _Bronnen_
 * Ontwerp van de star wars tekst is van: @scottbram op codepen
 ***
 
-Visual hierarchie
+# Visual hierarchie:
 
 _Acht schetsen:_
-
 ***
 
 1. Bij nummer een heb ik mijn naam in een speels lettertype gezet zodat het opvalt. Het is ook een groot font waardoor je er sneller naar kijkt. Doormiddel van een vakje onder mijn naam wordt je naar mijn biografie geleid. Achteraf kwam ik er achter dat het op een grafsteen lijkt.
@@ -74,7 +71,6 @@ _Acht schetsen:_
 ![IMG_5199](https://user-images.githubusercontent.com/60781257/188859942-477c195f-c3b4-4dfe-bfa0-c9dcbe3f91c6.jpeg)
 
 _Definitieve schets:_
-
 ***
 
 Ik wilde voor een minimalistische webpagina maken met mijn naam diagonaal geschreven. Mijn naam is heel groot zodat je het niet kan missen. De kleur van de tekst is wit op zwart zodat het meer naar voren komt. Ik heb een paarse vorm onder een deel van mijn tekst om het wat interessanter te maken.
