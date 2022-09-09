@@ -1,17 +1,14 @@
 # _CSS BASICS:_
 
-----------------
 _CSS Celectors:_
-----------------
+
 _**.card**_
 De card is het div element waar alle inhoud van het visitekaartje in zit. Ik heb ook een .card:hover element wat er voor zorgt dat de kaart groeit en een border krijgt. 
 
 _**card__bio**_
 Het element .card:hover .card__bio zorgt er voor dat de opacity van de tekst van 0 naar 1 wordt gezet.
 
-----------------
 _CSS Properties:_
-----------------
 
 _**Opacity**_
 In mijn .card__bio heb ik de property opacity staan. Dit ziet er zo uit;
@@ -35,9 +32,7 @@ Er zijn meerdere soorten waarden die je mee kan geven aan de property object fit
 * None       : De browser negeert de opmaak van de property.
 * Scale-down : De browser laat het hele plaatje zien. Dit lijkt op de waarde contain.
 
-----------------
 _Afbeelding schets:_
-----------------
 
 Hier onder staat een foto van mijn tweede tekening van mijn visitekaartje. 
 
@@ -51,9 +46,8 @@ _Bronnen_
 
 Visual hierarchie
 
-----------------
 _Acht schetsen:_
-----------------
+
 1. Bij nummer een heb ik mijn naam in een speels lettertype gezet zodat het opvalt. Het is ook een groot font waardoor je er sneller naar kijkt. Doormiddel van een vakje onder mijn naam wordt je naar mijn biografie geleid. Achteraf kwam ik er achter dat het op een grafsteen lijkt.
 
 2. Ik heb hier mijn naam verticaal geschreven. Dit valt extra erg op omdat het ook nog eens heel groot is. Direct daar naast staat de tekst in een eigen vakje.
@@ -73,9 +67,7 @@ _Acht schetsen:_
 ![IMG_5198](https://user-images.githubusercontent.com/60781257/188859910-580e8f4c-02be-47c7-92ba-e3238a759fd1.jpeg)
 ![IMG_5199](https://user-images.githubusercontent.com/60781257/188859942-477c195f-c3b4-4dfe-bfa0-c9dcbe3f91c6.jpeg)
 
-----------------
 _Definitieve schets:_
-----------------
 
 Ik wilde voor een minimalistische webpagina maken met mijn naam diagonaal geschreven. Mijn naam is heel groot zodat je het niet kan missen. De kleur van de tekst is wit op zwart zodat het meer naar voren komt. Ik heb een paarse vorm onder een deel van mijn tekst om het wat interessanter te maken.
 
