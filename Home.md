@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/60781257/189321883-4b22d9de-917f-4f9c-8003-b1cb83674960.png)
+<img width="1433" alt="Screenshot 2022-09-16 at 09 55 01" src="https://user-images.githubusercontent.com/60781257/190587541-21f9f0eb-9199-4479-870b-e2c02195fdbf.png">
 
 # _CSS BASICS:_
 
